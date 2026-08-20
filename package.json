@@ -1,0 +1,23 @@
+{
+  "name": "api-key-security-exercise",
+  "version": "1.0.0",
+  "description": "API key verification pattern demo for educational security exercise",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test-api.js"
+  },
+  "keywords": [
+    "express",
+    "security",
+    "api-key",
+    "education"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
